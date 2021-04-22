@@ -1,5 +1,3 @@
-# Introduction
-
 This module is a series of memory management visualisation: `copy_gc` and `mark_sweep`. 
 
 ## Documentation
@@ -10,6 +8,7 @@ Refer to API documentation for mark_sweep here.
 ## Before you start
 1. Learn more about module [here](https://github.com/source-academy/modules/wiki/Getting-Started).
 2. Make sure you have some knowledge in React and Typescript.
+3. Note that this visualisation is based on our own implementation of memory management methods.
 3. Have fun!
 
 ##  File structure
@@ -31,3 +30,11 @@ This applies for both copy_gc and mark_sweep.
 2. `index.tsx` can 'communicate' with `index.ts` through `init()` function in `index.ts` that will pass its returned value through `debuggerContext` in `index.tsx` once the function is invoked in the running Source program.
 3. A tab will show if the user import `copy_gc` or `mark_sweep`.
 4. Memory layout will only be shown after the user successfully invoke `initialize_memory()` function. 
+
+## Future enhancement
+
+These modules are built as part of CS4215 Programming Language Implementation project. To leverage on the implementation, here are some advancements that can be done:
+1. Viewing memory content of each node and also its children.
+2. Customisable and more generalised methods. We haven't get the chance to try and test out our visualisation with other way of Stop and Copy and Mark and Sweep garbage collection implementation so this can be a further exploration for the next project.
+3. More exception messages and error handling.
+4. Customisable color choice and more! You can explore the code to find out.
