@@ -26,7 +26,7 @@ All functions are stored within `src/bundles/copy_gc` or `src/bundles/mark_sweep
 ## Mechanism
 
 This applies for both copy_gc and mark_sweep.
-1. The API can be called from Source Academy Playground if it is exported in function 'export default function mark_sweep()' (or copy_gc) located at the bottom of index.ts
+1. The API can be called from Source Academy Playground if it is exported in function `export default function mark_sweep()` (or copy_gc) located at the bottom of index.ts
 2. `index.tsx` can 'communicate' with `index.ts` through `init()` function in `index.ts` that will pass its returned value through `debuggerContext` in `index.tsx` once the function is invoked in the running Source program.
 3. A tab will show if the user import `copy_gc` or `mark_sweep`.
 4. Memory layout will only be shown after the user successfully invoke `initialize_memory()` function. 
